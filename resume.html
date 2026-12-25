@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Karthikeyan K — Résumé | Penetration Tester &amp; Application Security</title>
+  <meta name="description" content="Résumé of Karthikeyan K — MCA graduate, part-time Cybersecurity Trainer and aspiring Penetration Tester / VAPT Engineer based in Coimbatore, India.">
+  <meta name="theme-color" content="#F5F6F1">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='19' fill='%230E211A'/%3E%3Ctext x='29' y='44' text-anchor='middle' font-family='Arial,Helvetica,sans-serif' font-weight='800' font-size='35' fill='%23ffffff'%3EK%3C/text%3E%3Ccircle cx='47' cy='45' r='6' fill='%23DDF28B'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --paper: #FFFFFF;
+      --canvas: #EEF1EC;
+      --ink: #0E211A;
+      --ink-soft: #293D35;
+      --muted: #586A62;
+      --muted-light: #78877F;
+      --jade: #0B8665;
+      --jade-deep: #086449;
+      --mint: #E2F4EC;
+      --lime: #DDF28B;
+      --line: #E3E9E4;
+      --line-strong: #CBD5CE;
+      --font-sans: "Manrope", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --font-serif: "Instrument Serif", Georgia, "Times New Roman", serif;
+      --font-mono: "JetBrains Mono", Consolas, "Courier New", monospace;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--canvas);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 14px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    a { color: inherit; text-decoration: none; }
+    p, h1, h2, h3, ul, ol { margin: 0; }
+    ul, ol { padding: 0; list-style: none; }
+
+    /* ---------- Toolbar (screen only) ---------- */
+    .resume-toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px 14px;
+      padding: 13px 20px;
+      background: rgba(245, 246, 241, .9);
+      border-bottom: 1px solid var(--line);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
+    }
+    .toolbar-back, .toolbar-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 40px;
+      padding: 9px 17px;
+      border-radius: 999px;
+      font-family: var(--font-sans);
+      font-size: .8rem;
+      font-weight: 700;
+      letter-spacing: -.01em;
+      cursor: pointer;
+      transition: transform .25s cubic-bezier(.16, 1, .3, 1), background .2s ease, border-color .2s ease, color .2s ease, box-shadow .25s ease;
+    }
+    .toolbar-back {
+      border: 1px solid var(--line-strong);
+      background: #fff;
+      color: var(--ink);
+    }
+    .toolbar-back:hover { border-color: var(--jade); color: var(--jade-deep); transform: translateY(-1px); }
+    .toolbar-btn {
+      border: 1px solid var(--ink);
+      background: var(--ink);
+      color: #fff;
+      box-shadow: 0 12px 22px -14px rgba(14, 33, 26, .65);
+    }
+    .toolbar-btn:hover { transform: translateY(-1px); background: #16352B; box-shadow: 0 16px 26px -14px rgba(14, 33, 26, .7); }
+    .toolbar-btn svg, .toolbar-back svg { width: 15px; height: 15px; flex: none; }
+    .toolbar-hint {
+      flex-basis: 100%;
+      text-align: center;
+      font-family: var(--font-mono);
+      font-size: .56rem;
+      font-weight: 500;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--muted-light);
+    }
+
+    /* ---------- Page sheet ---------- */
+    .sheet {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 22px auto 40px;
+      padding: 13mm 14mm 12mm;
+      background: var(--paper);
+      border: 1px solid rgba(14, 33, 26, .08);
+      border-radius: 6px;
+      box-shadow: 0 34px 70px -42px rgba(14, 33, 26, .45), 0 2px 6px rgba(14, 33, 26, .04);
+    }
+
+    /* ---------- Header ---------- */
+    .res-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 22px;
+      padding-bottom: 14px;
+      border-bottom: 2px solid var(--ink);
+    }
+    .res-name {
+      font-size: 2.42rem;
+      font-weight: 800;
+      line-height: .98;
+      letter-spacing: -.055em;
+      color: var(--ink);
+    }
+    .res-role {
+      margin-top: 8px;
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.12rem;
+      line-height: 1.2;
+      letter-spacing: -.005em;
+      text-wrap: balance;
+      color: var(--jade-deep);
+    }
+    .res-role span { font-family: var(--font-sans); font-style: normal; font-size: .72rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+    .res-contact {
+      flex: none;
+      display: grid;
+      gap: 4px;
+      justify-items: end;
+      padding-top: 5px;
+      font-size: .72rem;
+      font-weight: 600;
+      line-height: 1.45;
+      color: var(--ink-soft);
+      text-align: right;
+    }
+    .res-contact a { border-bottom: 1px solid transparent; transition: border-color .2s ease, color .2s ease; }
+    .res-contact a:hover { color: var(--jade-deep); border-color: var(--jade); }
+    .res-contact .sep { margin: 0 5px; color: var(--line-strong); }
+
+    /* ---------- Sections ---------- */
+    .res-section { margin-top: 15px; }
+    .res-section-head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+    .res-section-head .num {
+      font-family: var(--font-mono);
+      font-size: .55rem;
+      font-weight: 600;
+      letter-spacing: .08em;
+      color: var(--jade-deep);
+    }
+    .res-section-head h2 {
+      font-size: .74rem;
+      font-weight: 800;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+    .res-section-head::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--line);
+    }
+
+    .res-summary { font-size: .8rem; line-height: 1.62; color: var(--ink-soft); }
+    .res-summary strong { color: var(--ink); font-weight: 800; }
+
+    /* Experience */
+    .res-exp-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 2px;
+    }
+    .res-exp-head h3 { font-size: .93rem; font-weight: 800; line-height: 1.3; letter-spacing: -.02em; color: var(--ink); }
+    .res-exp-head h3 span { font-weight: 600; color: var(--muted); }
+    .res-exp-head .date {
+      flex: none;
+      font-family: var(--font-mono);
+      font-size: .58rem;
+      font-weight: 500;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+      color: var(--jade-deep);
+      white-space: nowrap;
+    }
+    .res-org { font-size: .77rem; font-weight: 700; color: var(--jade-deep); margin-bottom: 6px; }
+    .bullets { display: grid; gap: 3.5px; }
+    .bullets li {
+      position: relative;
+      padding-left: 13px;
+      font-size: .77rem;
+      line-height: 1.55;
+      color: var(--ink-soft);
+    }
+    .bullets li::before {
+      content: "";
+      position: absolute;
+      left: 1px;
+      top: .55em;
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: var(--jade);
+    }
+    .bullets li strong { font-weight: 800; color: var(--ink); }
+
+    /* Research entries */
+    .research-list { display: grid; gap: 8px; }
+    .res-item {
+      padding: 8px 10px 8px 11px;
+      border-left: 2px solid var(--mint);
+      background: #FAFCFA;
+      border-radius: 0 7px 7px 0;
+      break-inside: avoid;
+    }
+    .res-item--accent { border-left-color: var(--jade); background: linear-gradient(90deg, #F2FAF6, #FBFCFA 72%); }
+    .res-item-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 2px;
+    }
+    .res-item-head h3 { font-size: .82rem; font-weight: 800; line-height: 1.35; letter-spacing: -.015em; color: var(--ink); }
+    .res-item-head .tag {
+      flex: none;
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: var(--mint);
+      font-family: var(--font-mono);
+      font-size: .51rem;
+      font-weight: 600;
+      letter-spacing: .03em;
+      text-transform: uppercase;
+      color: var(--jade-deep);
+      white-space: nowrap;
+    }
+    .res-item-head .tag--lime { background: #EDF6CE; color: #4C5C18; }
+    .res-item-head .tag--sky { background: #E4EFF9; color: #215A7B; }
+    .res-item p { font-size: .75rem; line-height: 1.55; color: var(--ink-soft); }
+    .res-item p + p { margin-top: 2px; }
+    .res-item .stack { margin-top: 3px; font-family: var(--font-mono); font-size: .52rem; font-weight: 500; letter-spacing: .05em; text-transform: uppercase; color: var(--muted-light); }
+
+    /* Two-column blocks */
+    .res-columns {
+      display: grid;
+      grid-template-columns: minmax(0, 1.04fr) minmax(0, .96fr);
+      gap: 18px;
+      align-items: start;
+    }
+    .res-columns--top { margin-top: 15px; }
+    .res-columns > .res-section:first-child { margin-top: 0; }
+
+    .cert-list { display: grid; gap: 4px; }
+    .cert-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 4px 0;
+      border-bottom: 1px dashed var(--line);
+      break-inside: avoid;
+    }
+    .cert-row:last-child { border-bottom: 0; padding-bottom: 0; }
+    .cert-row strong { font-size: .745rem; font-weight: 800; line-height: 1.4; letter-spacing: -.012em; color: var(--ink); }
+    .cert-row strong span { font-weight: 600; color: var(--muted); }
+    .cert-row em {
+      flex: none;
+      font-style: normal;
+      font-family: var(--font-mono);
+      font-size: .54rem;
+      font-weight: 500;
+      letter-spacing: .02em;
+      color: var(--muted-light);
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    .edu-item { padding-bottom: 7px; break-inside: avoid; }
+    .edu-item + .edu-item { padding-top: 7px; border-top: 1px dashed var(--line); }
+    .edu-item-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+    .edu-item h3 { font-size: .8rem; font-weight: 800; line-height: 1.35; letter-spacing: -.015em; color: var(--ink); }
+    .edu-item h3 span { font-weight: 600; color: var(--muted); }
+    .edu-item .cgpa {
+      flex: none;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: var(--mint);
+      font-family: var(--font-mono);
+      font-size: .51rem;
+      font-weight: 600;
+      color: var(--jade-deep);
+      white-space: nowrap;
+    }
+    .edu-item p { margin-top: 1px; font-size: .74rem; color: var(--ink-soft); }
+    .edu-item .years { margin-top: 1px; font-family: var(--font-mono); font-size: .53rem; font-weight: 500; letter-spacing: .04em; text-transform: uppercase; color: var(--muted-light); }
+
+    .skills-grid { display: grid; gap: 6px; }
+    .skill-group {
+      display: grid;
+      grid-template-columns: 92px minmax(0, 1fr);
+      gap: 8px;
+      padding: 5px 0;
+      border-bottom: 1px dashed var(--line);
+      break-inside: avoid;
+    }
+    .skill-group:last-child { border-bottom: 0; padding-bottom: 0; }
+    .skill-group .label {
+      font-family: var(--font-mono);
+      font-size: .53rem;
+      font-weight: 600;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      color: var(--jade-deep);
+      line-height: 1.7;
+    }
+    .skill-group .values { font-size: .735rem; line-height: 1.55; font-weight: 600; color: var(--ink-soft); }
+
+    .achievement-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      padding: 7px 0;
+      border-bottom: 1px dashed var(--line);
+      break-inside: avoid;
+    }
+    .achievement-row:last-child { border-bottom: 0; padding-bottom: 0; }
+    .achievement-badge {
+      flex: none;
+      width: 24px;
+      height: 24px;
+      display: grid;
+      place-items: center;
+      border-radius: 8px;
+      background: var(--ink);
+      color: var(--lime);
+    }
+    .achievement-badge svg { width: 13px; height: 13px; }
+    .achievement-row strong { display: block; font-size: .76rem; font-weight: 800; line-height: 1.4; letter-spacing: -.012em; color: var(--ink); }
+    .achievement-row span { display: block; font-size: .71rem; line-height: 1.5; color: var(--muted); }
+
+    .res-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 6px 16px;
+      margin-top: 16px;
+      padding-top: 9px;
+      border-top: 1px solid var(--line);
+      font-family: var(--font-mono);
+      font-size: .5rem;
+      font-weight: 500;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      color: var(--muted-light);
+    }
+    .res-foot a:hover { color: var(--jade-deep); }
+
+    /* ---------- Responsive (screen) ---------- */
+    @media (max-width: 860px) {
+      .sheet {
+        width: auto;
+        min-height: 0;
+        margin: 14px 12px 28px;
+        padding: 24px 20px 22px;
+      }
+      .res-head { flex-direction: column; gap: 12px; }
+      .res-contact { justify-items: start; text-align: left; padding-top: 0; }
+      .res-name { font-size: 2.15rem; }
+      .res-columns { grid-template-columns: 1fr; gap: 15px; }
+      .res-item-head { flex-wrap: wrap; gap: 3px 8px; }
+      .res-exp-head { flex-wrap: wrap; gap: 2px 10px; }
+      .skill-group { grid-template-columns: 80px minmax(0, 1fr); }
+      .cert-row { flex-wrap: wrap; gap: 0 8px; }
+      .cert-row em { text-align: left; white-space: normal; }
+    }
+    @media (max-width: 420px) {
+      .resume-toolbar { padding: 11px 12px; }
+      .toolbar-back, .toolbar-btn { flex: 1 1 130px; }
+      .sheet { margin: 10px 8px 22px; padding: 20px 15px 18px; }
+      .res-name { font-size: 1.95rem; }
+      .skill-group { grid-template-columns: 1fr; gap: 2px; }
+    }
+
+    /* ---------- Print ---------- */
+    @page { size: A4; margin: 10mm 11mm; }
+    @media print {
+      html, body { background: #fff !important; }
+      body { font-size: 9.6pt; line-height: 1.45; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      .resume-toolbar { display: none !important; }
+      .sheet {
+        width: auto;
+        min-height: 0;
+        margin: 0;
+        padding: 0;
+        border: 0;
+        border-radius: 0;
+        box-shadow: none;
+      }
+      .res-head { padding-bottom: 9px; }
+      .res-name { font-size: 25pt; }
+      .res-role { margin-top: 4px; font-size: 12.5pt; }
+      .res-contact { font-size: 7.3pt; gap: 2px; }
+      .res-section { margin-top: 10px; }
+      .res-section-head { margin-bottom: 5px; }
+      .res-section-head h2 { font-size: 7.2pt; }
+      .res-summary { font-size: 8pt; line-height: 1.5; }
+      .bullets { gap: 2px; }
+      .bullets li { font-size: 7.7pt; line-height: 1.45; }
+      .res-org { font-size: 7.8pt; margin-bottom: 3px; }
+      .res-exp-head h3 { font-size: 9.4pt; }
+      .res-item { padding: 5px 7px 5px 8px; }
+      .res-item p { font-size: 7.5pt; line-height: 1.45; }
+      .res-item-head h3 { font-size: 8.2pt; }
+      .research-list { gap: 5px; }
+      .res-columns { gap: 12px; }
+      .res-columns--top { margin-top: 10px; }
+      .cert-list { gap: 1px; }
+      .cert-row { padding: 2.5px 0; }
+      .cert-row strong { font-size: 7.4pt; }
+      .cert-row em { font-size: 6pt; }
+      .edu-item { padding-bottom: 4px; }
+      .edu-item + .edu-item { padding-top: 4px; }
+      .edu-item h3 { font-size: 8pt; }
+      .edu-item p { font-size: 7.3pt; }
+      .skill-group { padding: 3px 0; grid-template-columns: 82px minmax(0, 1fr); }
+      .skill-group .label { font-size: 5.7pt; }
+      .skill-group .values { font-size: 7.2pt; line-height: 1.45; }
+      .skills-grid { gap: 2px; }
+      .achievement-row { padding: 4px 0; }
+      .achievement-row strong { font-size: 7.6pt; }
+      .achievement-row span { font-size: 7pt; }
+      .res-foot { margin-top: 10px; padding-top: 6px; font-size: 5.6pt; }
+      .res-item, .cert-row, .edu-item, .skill-group, .achievement-row, .res-section-head { break-inside: avoid; page-break-inside: avoid; }
+      .res-section-head { break-after: avoid; page-break-after: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="resume-toolbar" role="toolbar" aria-label="Résumé actions">
+    <a class="toolbar-back" href="index.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+      Back to portfolio
+    </a>
+    <button class="toolbar-btn" type="button" id="print-resume">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7.5 10.5 12 15l4.5-4.5M4 20h16"/></svg>
+      Save as PDF / Print
+    </button>
+    <span class="toolbar-hint">A4 layout &middot; In the print dialog choose &ldquo;Save as PDF&rdquo;</span>
+  </div>
+
+  <main class="sheet" id="resume">
+    <header class="res-head">
+      <div>
+        <h1 class="res-name">Karthikeyan K</h1>
+        <p class="res-role">Penetration Tester <span>&middot;</span> VAPT <span>&middot;</span> Application Security</p>
+      </div>
+      <address class="res-contact" style="font-style: normal;">
+        <span>Coimbatore, Tamil Nadu, India</span>
+        <span><a href="tel:+919345337838">+91 93453 37838</a><span class="sep">|</span><a href="mailto:karthikeyanvds@gmail.com">karthikeyanvds@gmail.com</a></span>
+        <span><a href="https://www.linkedin.com/in/karthikeyan-k" target="_blank" rel="noopener noreferrer">linkedin.com/in/karthikeyan-k</a><span class="sep">|</span><a href="https://github.com/karthikeyank-vapt" target="_blank" rel="noopener noreferrer">github.com/karthikeyank-vapt</a></span>
+      </address>
+    </header>
+
+    <section class="res-section" aria-labelledby="r-summary">
+      <div class="res-section-head"><span class="num">01</span><h2 id="r-summary">Professional Summary</h2></div>
+      <p class="res-summary">MCA graduate (2024&ndash;2026) and part-time <strong>Cybersecurity Trainer at SecForgTek Solutions</strong> with hands-on practice in <strong>Web Application Security, API Security, Vulnerability Assessment and Penetration Testing (VAPT)</strong>. Familiar with OWASP Top 10 and API Security Top 10, manual exploitation and responsible disclosure. Built Python tools for reconnaissance automation and web vulnerability scanning. Seeking an entry-level <strong>Penetration Testing, VAPT or Application Security</strong> role.</p>
+    </section>
+
+    <section class="res-section" aria-labelledby="r-experience">
+      <div class="res-section-head"><span class="num">02</span><h2 id="r-experience">Experience</h2></div>
+      <div class="res-exp-head">
+        <h3>Cybersecurity Trainer <span>(Part-time)</span></h3>
+        <span class="date">October 2026 &ndash; Present</span>
+      </div>
+      <p class="res-org">SecForgTek Solutions &middot; Coimbatore, India</p>
+      <ul class="bullets">
+        <li>Guided students in cybersecurity concepts, VAPT and Web Application Security.</li>
+        <li>Mentored student teams in cybersecurity project architecture and implementation.</li>
+        <li>Delivered practical demonstrations and hands-on technical guidance.</li>
+        <li>Assisted students with testing, troubleshooting and project development.</li>
+      </ul>
+    </section>
+
+    <section class="res-section" aria-labelledby="r-research">
+      <div class="res-section-head"><span class="num">03</span><h2 id="r-research">Security Research &amp; Responsible Disclosure</h2></div>
+      <div class="research-list">
+        <article class="res-item res-item--accent">
+          <div class="res-item-head">
+            <h3>Authentication &amp; Access-Control Findings &mdash; NASA VDP</h3>
+            <span class="tag">Acknowledged &middot; Jan 2026</span>
+          </div>
+          <p>While testing within NASA&rsquo;s Vulnerability Disclosure Program, followed an OWASP Top 10-based methodology and identified authentication and access-control issues in a NASA web application. Reported through NASA&rsquo;s VDP; findings acknowledged by NASA Security in January 2026.</p>
+        </article>
+        <article class="res-item">
+          <div class="res-item-head">
+            <h3>OAuth 2.0 Open Redirect with Security Impact</h3>
+            <span class="tag tag--sky">Validated &middot; Feb 2026</span>
+          </div>
+          <p>Studied a production OAuth 2.0 authorization flow in a managed bug bounty program, tested redirect handling and identified an open-redirect issue with security impact. Reported responsibly; finding confirmed and validated by the program&rsquo;s security team.</p>
+        </article>
+        <article class="res-item">
+          <div class="res-item-head">
+            <h3>Cross-Account Email Verification via Insufficient Authorization</h3>
+            <span class="tag tag--lime">Bugcrowd &middot; P4 Accepted</span>
+          </div>
+          <p>Identified missing authorization checks in a guest confirmation endpoint that allowed cross-account email verification and led to email enumeration. Initially reported as Broken Access Control / IDOR, then reclassified as Username/Email Enumeration (Non-Brute Force), P4 priority.</p>
+        </article>
+        <article class="res-item">
+          <div class="res-item-head">
+            <h3>Continuous Responsible Disclosure</h3>
+            <span class="tag">Ongoing</span>
+          </div>
+          <p>Regularly participate in responsible disclosure programs on HackerOne, Bugcrowd and Intigriti, testing web applications for information disclosure and related security issues. Acknowledged for reporting verbose backend error information exposed to unauthenticated users.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="res-section" aria-labelledby="r-projects">
+      <div class="res-section-head"><span class="num">04</span><h2 id="r-projects">Security Projects</h2></div>
+      <div class="research-list">
+        <article class="res-item">
+          <div class="res-item-head">
+            <h3>Modular Automated Information Gathering Framework</h3>
+            <span class="tag">Python &middot; Linux CLI</span>
+          </div>
+          <p>Python-based reconnaissance framework that automates subdomain enumeration, live-host detection, endpoint extraction, JavaScript and file analysis, and sensitive-file discovery. Uses ThreadPoolExecutor for multithreaded processing, reduces manual recon time and generates structured assessment reports.</p>
+          <p class="stack">Python &middot; ThreadPoolExecutor &middot; Subdomain Enumeration &middot; JS &amp; File Analysis &middot; Reporting</p>
+        </article>
+        <article class="res-item">
+          <div class="res-item-head">
+            <h3>OWASP Lite Vulnerability Scanner</h3>
+            <span class="tag">Python &middot; CLI</span>
+          </div>
+          <p>Lightweight, modular security scanner that checks web applications for common OWASP Top 10 issues &mdash; XSS, SQL Injection, security misconfigurations and directory listing exposure &mdash; behind an interactive command-line interface with automated result collection.</p>
+          <p class="stack">Python &middot; XSS &middot; SQL Injection &middot; Misconfiguration Checks &middot; Directory Listing Exposure</p>
+        </article>
+      </div>
+    </section>
+
+    <div class="res-columns res-columns--top">
+      <section class="res-section" aria-labelledby="r-certs">
+        <div class="res-section-head"><span class="num">05</span><h2 id="r-certs">Certifications</h2></div>
+        <div class="cert-list">
+          <div class="cert-row"><strong>Certified LLM Security Professional <span>(CLLMSP)</span></strong><em>Red Team Leaders</em></div>
+          <div class="cert-row"><strong>Certified Network Security Practitioner <span>(CNSP)</span></strong><em>The SecOps Group</em></div>
+          <div class="cert-row"><strong>SQL Injection Attacks</strong><em>EC-Council</em></div>
+          <div class="cert-row"><strong>Penetration Testing with Metasploit</strong><em>LinkedIn Learning</em></div>
+          <div class="cert-row"><strong>Security Analyst Certificate Program</strong><em>Skill India (NSDC)</em></div>
+          <div class="cert-row"><strong>Ethical Hacking &amp; Pentest Mastery</strong><em>Udemy</em></div>
+          <div class="cert-row"><strong>Python Programming Certification</strong><em>IIT Bombay</em></div>
+        </div>
+      </section>
+
+      <div>
+        <section class="res-section" aria-labelledby="r-education">
+          <div class="res-section-head"><span class="num">06</span><h2 id="r-education">Education</h2></div>
+          <div class="edu-item">
+            <div class="edu-item-head">
+              <h3>Master of Computer Applications <span>(MCA)</span></h3>
+              <span class="cgpa">CGPA 7.3 / 10</span>
+            </div>
+            <p>P.S.N.A College of Engineering and Technology</p>
+            <p class="years">2024 &ndash; 2026</p>
+          </div>
+          <div class="edu-item">
+            <div class="edu-item-head">
+              <h3>Bachelor of Computer Science <span>(B.Sc.)</span></h3>
+              <span class="cgpa">CGPA 7.0 / 10</span>
+            </div>
+            <p>Vidhyasagar College of Arts and Science</p>
+            <p class="years">2020 &ndash; 2023</p>
+          </div>
+        </section>
+
+        <section class="res-section" aria-labelledby="r-achievements">
+          <div class="res-section-head"><span class="num">07</span><h2 id="r-achievements">Achievements</h2></div>
+          <div class="achievement-row">
+            <span class="achievement-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v5a4 4 0 0 1-8 0V4ZM8 6H5v1.5A3.5 3.5 0 0 0 8.5 11M16 6h3v1.5A3.5 3.5 0 0 1 15.5 11M12 13v4M8.5 20h7M10 17h4"/></svg></span>
+            <div>
+              <strong>Final Round Qualifier &mdash; TCS HackQuest 2026</strong>
+              <span>Cybersecurity competition &middot; penetration testing, web application security and vulnerability assessment.</span>
+            </div>
+          </div>
+          <div class="achievement-row">
+            <span class="achievement-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 13h4.5l2.5-7 4 13 2.5-6h5.5"/></svg></span>
+            <div>
+              <strong>100+ TryHackMe Rooms Cleared</strong>
+              <span>Hands-on labs and practical security challenges.</span>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <section class="res-section" aria-labelledby="r-skills">
+      <div class="res-section-head"><span class="num">08</span><h2 id="r-skills">Technical Skills</h2></div>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <span class="label">Security</span>
+          <span class="values">Web Application Security, API Security, Penetration Testing, Vulnerability Assessment (VAPT), OWASP Top 10 &amp; API Top 10, Reconnaissance &amp; Enumeration, Authentication &amp; Authorization Testing, IDOR, XSS, SQL Injection, SSRF, CSRF, XXE, Threat Modeling, CVSS Scoring, CWE/CVE Classification, Technical Report Writing</span>
+        </div>
+        <div class="skill-group">
+          <span class="label">Pentest Tools</span>
+          <span class="values">Burp Suite, Caido, OWASP ZAP, Metasploit, SQLmap, Hydra, ffuf, Netcat</span>
+        </div>
+        <div class="skill-group">
+          <span class="label">Network &amp; Recon</span>
+          <span class="values">Nmap, Wireshark, Nessus, OpenVAS, Cisco Packet Tracer</span>
+        </div>
+        <div class="skill-group">
+          <span class="label">Platforms</span>
+          <span class="values">Kali Linux, Ubuntu, Linux CLI &middot; REST API, JWT, OAuth 2.0, TCP/IP &amp; Networking, Linux Administration</span>
+        </div>
+        <div class="skill-group">
+          <span class="label">Code &amp; Misc</span>
+          <span class="values">Python, Git, GitHub &middot; Security monitoring &amp; incident-response fundamentals</span>
+        </div>
+      </div>
+    </section>
+
+    <footer class="res-foot">
+      <span>Karthikeyan K &mdash; Résumé</span>
+      <span><a href="index.html">Portfolio</a> &middot; <a href="https://github.com/karthikeyank-vapt" target="_blank" rel="noopener noreferrer">github.com/karthikeyank-vapt</a> &middot; <a href="https://www.linkedin.com/in/karthikeyan-k" target="_blank" rel="noopener noreferrer">linkedin.com/in/karthikeyan-k</a></span>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('print-resume');
+      if (btn) {
+        btn.addEventListener('click', function () { window.print(); });
+      }
+    })();
+  </script>
+</body>
+</html>
